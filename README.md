@@ -18,9 +18,6 @@ Currently contributing to a live freelance project in a cross-functional team, s
 
 Multilingual: **Spanish · English C1 · French C1**, effective in international and distributed teams.
 
-- Open to **full-time, contract, and freelance** opportunities
-- Available remotely · Based in **Spain**
-
 <br clear="right"/>
 
 ---
